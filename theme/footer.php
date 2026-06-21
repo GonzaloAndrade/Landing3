@@ -9,7 +9,7 @@
 	<div class="site-container site-footer__top">
 		<a class="brand brand--footer" href="<?php echo esc_url( home_url( '/' ) ); ?>">
 			<span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></span>
-			<span>Clara<span>Salud</span></span>
+			<span>Clara<span>Saluddd</span></span>
 		</a>
 		<p><?php esc_html_e( 'Medicina cercana para cuidar lo que más importa.', 'wp-vibecoder-starter' ); ?></p>
 		<div class="footer-contact">
