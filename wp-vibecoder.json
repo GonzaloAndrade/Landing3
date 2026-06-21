@@ -1,0 +1,15 @@
+{
+  "name": "Clara Salud",
+  "starter": "base",
+  "version": "1.7.0",
+  "themeFolder": "theme",
+  "requires": {
+    "wordpress": ">=6.0",
+    "plugins": []
+  },
+  "development": {
+    "wordpress": true,
+    "recommendedEnvironment": "LocalWP",
+    "staticPreviewPath": "preview"
+  }
+}
