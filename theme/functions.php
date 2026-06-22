@@ -2,7 +2,7 @@
 /**
  * Theme setup and assets.
  *
- * @package WP_Vibecoder_Starter
+ * @package WP_Vibecoder_Starters
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
